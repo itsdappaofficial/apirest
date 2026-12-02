@@ -3095,7 +3095,7 @@
   {
     "id": 1791974595143,
     "username": "jeje",
-    "name": "jeje",
+    "name": "Zahra putri Rhamadani",
     "email": "zahraputrirhamadani8@gmail.com",
     "password": "$2b$10$toolJhhUFJ9aUH/iGnVAu.X/r5iJxuNBUV4i.Dn95yuQC9qE3.FWe",
     "apikey": "bhh6ce4p",
@@ -3103,7 +3103,8 @@
     "premium": true,
     "createdAt": "2026-10-14T10:43:15.143Z",
     "expiredAt": "2026-11-27T03:43:00.000Z",
-    "ExpLimit": "27 November 2026"
+    "ExpLimit": "27 November 2026",
+    "picture": "https://lh3.googleusercontent.com/a/ACg8ocIggtyj1WrY2gIRyPrEZJwl5h18TrwzxsCbgkvpLnQUM2svklw=s96-c"
   },
   {
     "id": 1791974680776,
