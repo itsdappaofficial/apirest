@@ -1196,8 +1196,8 @@
     "limit": 10121,
     "premium": true,
     "createdAt": "2026-06-30T05:50:41.307Z",
-    "expiredAt": "2026-12-03T06:07:36.659Z",
-    "ExpLimit": "3 Desember 2026",
+    "expiredAt": "2027-03-01T23:07:00.000Z",
+    "ExpLimit": "2 Maret 2027",
     "processedPayQrisInvoices": [
       "INVfd8738e"
     ]
